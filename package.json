@@ -24,8 +24,8 @@
   "dependencies": {
     "better-sqlite3": "^13.2.0",
     "electron-updater": "^6.8.11",
-    "exiftool-vendored": "^39.4.0",
-    "sharp": "^0.35.5",
+    "exiftool-vendored": "^39.5.0",
+    "sharp": "^0.35.6",
     "yazl": "^3.3.1",
     "zod": "^4.6.7"
   },
